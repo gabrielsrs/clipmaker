@@ -1,0 +1,6 @@
+# Environment files with secrets
+config.js
+
+# Keep the examples
+!.env.example
+!config.example.js
